@@ -134,6 +134,72 @@ abstract class AppLocalizations {
   /// **'Do IT'**
   String get doIt;
 
+  /// No description provided for @changeLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Change Language'**
+  String get changeLanguage;
+
+  /// No description provided for @weatherSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Weather'**
+  String get weatherSearch;
+
+  /// No description provided for @enterCityName.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter City Name'**
+  String get enterCityName;
+
+  /// No description provided for @humidity.
+  ///
+  /// In en, this message translates to:
+  /// **'Humidity'**
+  String get humidity;
+
+  /// No description provided for @wind.
+  ///
+  /// In en, this message translates to:
+  /// **'Wind'**
+  String get wind;
+
+  /// No description provided for @pressure.
+  ///
+  /// In en, this message translates to:
+  /// **'Pressure'**
+  String get pressure;
+
+  /// No description provided for @kmh.
+  ///
+  /// In en, this message translates to:
+  /// **'Km/h'**
+  String get kmh;
+
+  /// No description provided for @mb.
+  ///
+  /// In en, this message translates to:
+  /// **'mb'**
+  String get mb;
+
+  /// No description provided for @search.
+  ///
+  /// In en, this message translates to:
+  /// **'Search'**
+  String get search;
+
+  /// No description provided for @searchForACity.
+  ///
+  /// In en, this message translates to:
+  /// **'Search for a city to see weather data.'**
+  String get searchForACity;
+
+  /// No description provided for @condition.
+  ///
+  /// In en, this message translates to:
+  /// **'Condition'**
+  String get condition;
+
   /// No description provided for @onboarding1Title.
   ///
   /// In en, this message translates to:

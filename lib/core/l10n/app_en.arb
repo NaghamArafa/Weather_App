@@ -1,0 +1,13 @@
+{
+  "weatherSearch": "Weather",
+  "enterCityName": "Enter City Name",
+  "humidity":"Humidity",
+    "wind":"Wind",
+  "pressure": "Pressure",
+  "kmh": "Km/h",
+  "mb": "mb",
+  "search": "Search",
+  "searchForACity": "Search for a city to see weather data.",
+  "condition": "Condition"
+
+}

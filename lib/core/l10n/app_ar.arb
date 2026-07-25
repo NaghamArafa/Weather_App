@@ -1,0 +1,14 @@
+{
+  "weatherSearch": "الطقس",
+  "enterCityName": "أدخل اسم المدينة",
+  "humidity": "الرطوبة",
+  "wind": "سرعة الرياح",
+  "pressure": "الضغط الجوي",
+  "kmh": "كم/س",
+  "mb":  "مليبار",
+  "search": "بحث",
+  "searchForACity": "ابحث عن مدينة لمعرفة حالة الطقس.",
+  "condition": "حالة الطقس",
+  "changeLanguage": "تغيير اللغة"
+
+}
